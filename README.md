@@ -19,8 +19,8 @@ research itself: the widget's content always comes from heyresearch.xyz.
 
 ## Why Robinhood Chain only
 
-HEY Research Lab researches Robinhood Chain (chain id `4663`, CAIP-2 `eip155:4663`) only. A
-contract ref is `0x…` or `4663:0x…`; any other chain is refused with `unsupported_chain`, and the
+This package frames Robinhood Chain contracts only (chain id `4663`, CAIP-2 `eip155:4663`), HEY's
+home chain. A contract ref is `0x…` or `4663:0x…`; any other chain is refused with `unsupported_chain`, and the
 element shows its fallback content instead of a frame.
 
 ## Install
